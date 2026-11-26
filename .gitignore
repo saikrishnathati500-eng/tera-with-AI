@@ -1,0 +1,14 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+tfplan.txt
+terraform.tfvars
+.env
+.env.*
+__pycache__/
+*.pyc
+venv/
+.venv/
+ai-report.txt
